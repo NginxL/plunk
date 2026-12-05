@@ -1,5 +1,18 @@
 # Changelog
 
+## [0.20.0](https://github.com/useplunk/plunk/compare/v0.19.0...v0.20.0) (2026-12-05)
+
+
+### Features
+
+* **web:** redesign domain setup and add zone file export ([#612](https://github.com/useplunk/plunk/issues/612)) ([7087702](https://github.com/useplunk/plunk/commit/7087702fa1a2236cb1becfdfe1ad7737df83931e))
+
+
+### Bug Fixes
+
+* **web:** onboarding says three DNS records ([3e89463](https://github.com/useplunk/plunk/commit/3e8946320a02934ec37072d1238e87c9633e818d))
+* **web:** sandbox the email editor preview iframes ([8cf1f68](https://github.com/useplunk/plunk/commit/8cf1f685b36076a546f72a237ef25ba269499a00))
+
 ## [0.19.0](https://github.com/useplunk/plunk/compare/v0.18.0...v0.19.0) (2026-12-04)
 
 
